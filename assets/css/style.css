@@ -1,0 +1,93 @@
+
+/* Container for the video feed */
+.ytcfb-video-feed {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    padding: 16px;
+}
+
+/* Individual video item */
+.ytcfb-video-item {
+    flex: 1 1 300px;
+    max-width: 300px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Thumbnail wrapper with play icon overlay */
+.ytcfb-thumbnail-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* 16:9 aspect ratio */
+}
+
+.ytcfb-thumbnail-wrapper img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 16 / 9;
+}
+
+.ytcfb-play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.ytcfb-play-icon svg {
+    fill: #fff;
+    width: 24px;
+    height: 24px;
+}
+
+/* Video title */
+.ytcfb-video-title {
+    padding: 8px 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .ytcfb-video-item {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
+.ytcfb-modal-backdrop-close {
+    position: fixed;
+    top: 20%;
+    right: 14%;
+    font-size: 2rem;
+    color: white;
+    z-index: 1055;
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 0px 8px;
+    line-height: 1;
+    border-radius: 50%;
+    width: 32px;
+    height: 34px;
+    transform: translateX(50px);
+}
